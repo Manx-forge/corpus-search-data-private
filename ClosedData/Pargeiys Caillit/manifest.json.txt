@@ -3,4 +3,5 @@
 	"createdCircaEnd": "1750-01-01",
 	"ident": "PargeiysCaillit",
 	"name": "Pargeiys Caillit",
+	"inlineSpeakerCodes": ["SATAN", "JEE", "ADAM", "AUE", "MESSIAS", "BEELZEBUB", "PECCAH", "MIALL", "CHAOS", "ABDIEL", "URIEL", "SIN", "RAPHAEL", "MOLOCK", "MAMON", "EVE", "BELIAL", "BAASE"],
 }
